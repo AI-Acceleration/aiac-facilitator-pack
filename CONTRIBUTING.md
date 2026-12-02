@@ -17,6 +17,14 @@ grants broader permissions than it says, or a status-check output that reveals
 more than it should), follow [`SECURITY.md`](SECURITY.md) instead of opening a
 public issue.
 
+## How an accepted change reaches the kit
+
+The kit in this repo is published from the maintainers' internal source, which
+also feeds the live program it is used in. When a PR here is accepted, the
+maintainers port the change into that source first, and it comes back to this
+repo in the next export. The change and its credit are kept; the commit that
+lands it may be the export rather than your merge.
+
 ## Getting set up
 
 ```bash
