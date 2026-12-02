@@ -92,7 +92,7 @@ prints `C:/Users/...`), not plain `pwd` (which prints `/c/Users/...`).
 | **Python 3** | Several skills use it behind the scenes to process files. You won't program in Python. |
 | **`jq`** | A tiny tool for reading JSON. The context bar you set up in the session depends on it: without `jq` the bar never appears, and there's no error message. |
 | **Obsidian** | Your "second brain": the app where your notes, projects and everything you make with AI live, linked together. |
-| **Transcription tool** (optional) | Captures meetings as text so Claude can turn them into minutes. Any tool works, or none. |
+| **Transcription tool** (optional) | Captures meetings as text so Claude can turn them into minutes. Any tool works, or none; one with an MCP connection saves you pasting transcripts by hand. |
 
 ---
 
@@ -346,11 +346,11 @@ If anything fails, help me fix it.
 
 After the session you can turn meetings into minutes with Claude. You need the meeting as text, and any of these works:
 
-- **Granola** (granola.ai), an AI meeting recorder. Any email works. At the login screen use **Continue with Google** (or Microsoft), not the **SSO** button, which is for enterprise accounts only.
-- **Another transcription tool** you already use (Zoom, Teams, Meet, Otter and others).
-- **No tool at all.** You paste a transcript into Claude by hand.
+- **Granola** (granola.ai), an AI meeting recorder, and the recommended default: its free plan connects to Claude over MCP, so Claude fetches the full transcript on its own. Any email works. At the login screen use **Continue with Google** (or Microsoft), not the **SSO** button, which is for enterprise accounts only.
+- **Another transcription tool** you already use (Zoom, Teams, Meet, Otter and others). It works just as well **if it has an MCP connection that returns the full transcript**, not only a summary.
+- **A tool without MCP, or no tool at all.** This works too, but you paste each transcript into Claude by hand every time you make minutes, and that gets tedious once you have a few meetings a week.
 
-Tell your facilitator which one you'll use. Nothing here blocks the session.
+Tell your facilitator which one you'll use, and whether it has MCP. Nothing here blocks the session.
 
 > **Recording needs consent.** Only record a meeting when everyone in it has agreed. Your facilitator will ask you before recording your session, and you can say no.
 
@@ -363,6 +363,15 @@ I need to install Granola (granola.ai), an AI meeting recorder. Walk me through 
 3. Connect my calendar and check that my meetings show up.
 4. Let's record 30 seconds of me talking and confirm it creates a transcript and a summary.
 If anything fails, help me diagnose it.
+```
+
+If you use another tool, this prompt checks whether it has MCP (paste into claude.ai):
+
+```
+I use [name of the app] to record and transcribe meetings.
+1. Tell me whether it has an official MCP server or connector that Claude Code can use to read full transcripts, and give me the link to its documentation.
+2. If it does, explain how to connect it.
+3. If it doesn't, say so plainly.
 ```
 
 ---
@@ -441,7 +450,7 @@ Hi Claude. I'm getting ready for my Claude Code onboarding session. Let's run a 
      claude_team or claude_enterprise means a team account: my organization's admin decides which connectors I see and may hand out plugins. Anything else, or no output, means a personal account. Neither one is a problem.
 
 5. MEETING TRANSCRIPTION (never a blocker)
-   - Ask me how I'll capture meetings after the session: Granola, another transcription tool, or pasting transcripts by hand. Any answer is fine. Just note it.
+   - Ask me how I'll capture meetings after the session: Granola, another transcription tool (and whether it has MCP), or pasting transcripts by hand. Any answer is fine. Just note it.
 
 6. SUMMARY
    - Give me a table with each point and READY or MISSING: vault (not in a synced folder), Obsidian opened the same folder (.obsidian found), setup files in the INBOX, "Copy path" works, git, gh, gh logged in, Python 3, jq, Claude Code. Add a row "Claude account" (personal or team), a row "GitHub username" and a row "transcription" with my answer.

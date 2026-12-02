@@ -2,6 +2,18 @@
 
 All notable changes to the AIAC Facilitator Pack. Dates are in YYYY-MM-DD.
 
+## Unreleased
+
+### Changed
+
+- **Meeting transcription: MCP is the deciding factor, and pasting has a
+  cost.** Doc 01 Step 9 now recommends Granola (its free plan connects to
+  Claude over MCP), accepts any other tool that has an MCP connection
+  returning the full transcript, and says plainly that a tool without MCP,
+  or no tool, means pasting each transcript into Claude by hand every time
+  you make minutes. It adds a prompt that checks whether a participant's
+  app has MCP, and the pre-flight asks for that answer. English and Spanish.
+
 ## v0.2.0 — 2026-11-25
 
 This release makes the kit safer to hand to people who have never used Claude
