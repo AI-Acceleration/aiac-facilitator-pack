@@ -93,7 +93,7 @@ imprime `C:/Users/...`), no `pwd` a secas (que imprime `/c/Users/...`).
 | **Python 3** | Varias skills lo usan por dentro para procesar archivos. Tú no vas a programar en Python. |
 | **`jq`** | Una herramienta chiquita para leer JSON. La barra de contexto que montas en la sesión depende de ella: sin `jq` la barra nunca aparece y no hay mensaje de error. |
 | **Obsidian** | Tu «segundo cerebro»: la app donde viven tus notas, tus proyectos y todo lo que generes con IA, conectado entre sí. |
-| **Herramienta de transcripción** (opcional) | Convierte reuniones en texto para que Claude arme la minuta. Sirve cualquiera, o ninguna. |
+| **Herramienta de transcripción** (opcional) | Convierte reuniones en texto para que Claude arme la minuta. Sirve cualquiera, o ninguna; una con conexión MCP te ahorra pegar transcripciones a mano. |
 
 ---
 
@@ -347,11 +347,11 @@ Si algo falla, ayúdame a resolverlo.
 
 Después de la sesión puedes convertir reuniones en minutas con Claude. Necesitas la reunión en texto, y sirve cualquiera de estas opciones:
 
-- **Granola** (granola.ai), un grabador de reuniones con IA. Sirve cualquier correo. En la pantalla de entrada usa **Continue with Google** (o Microsoft), no el botón de **SSO**, que es sólo para cuentas empresariales.
-- **Otra herramienta de transcripción** que ya uses (Zoom, Teams, Meet, Otter y otras).
-- **Ninguna herramienta.** Le pegas la transcripción a Claude a mano.
+- **Granola** (granola.ai), un grabador de reuniones con IA, y la opción recomendada: su plan gratis se conecta con Claude por MCP, así que Claude trae la transcripción completa solo. Sirve cualquier correo. En la pantalla de entrada usa **Continue with Google** (o Microsoft), no el botón de **SSO**, que es sólo para cuentas empresariales.
+- **Otra herramienta de transcripción** que ya uses (Zoom, Teams, Meet, Otter y otras). Sirve igual **si tiene conexión MCP que entregue la transcripción completa**, no sólo un resumen.
+- **Una herramienta sin MCP, o ninguna.** También funciona, pero le pegas cada transcripción a Claude a mano cada vez que armas una minuta, y eso se vuelve pesado cuando tienes varias reuniones por semana.
 
-Dile a tu facilitador cuál vas a usar. Nada de esto bloquea la sesión.
+Dile a tu facilitador cuál vas a usar, y si tiene MCP. Nada de esto bloquea la sesión.
 
 > **Grabar necesita consentimiento.** Graba una reunión sólo cuando todos los presentes estén de acuerdo. Tu facilitador te va a preguntar antes de grabar tu sesión, y puedes decir que no.
 
@@ -364,6 +364,15 @@ Necesito instalar Granola (granola.ai), un grabador de reuniones con IA. Guíame
 3. Conecta mi calendario y verifica que aparecen mis reuniones.
 4. Grabemos 30 segundos de mí hablando y confirma que genera una transcripción y un resumen.
 Si algo falla, ayúdame a diagnosticarlo.
+```
+
+Si usas otra herramienta, este prompt comprueba si tiene MCP (pégalo en claude.ai):
+
+```
+Uso [nombre de la app] para grabar y transcribir reuniones.
+1. Dime si tiene un servidor MCP o conector oficial que Claude Code pueda usar para leer transcripciones completas, y dame el link a la documentación.
+2. Si lo tiene, explícame cómo se conecta.
+3. Si no lo tiene, dímelo claro.
 ```
 
 ---
@@ -444,7 +453,7 @@ Hola, Claude. Me estoy preparando para mi sesión de inicio con Claude Code. Vam
      claude_team o claude_enterprise significa una cuenta de equipo: el administrador de mi organización decide qué conectores veo y puede repartir plugins. Cualquier otra cosa, o nada, significa una cuenta personal. Ninguna de las dos es un problema.
 
 5. TRANSCRIPCIÓN DE REUNIONES (nunca es una falta)
-   - Pregúntame cómo voy a capturar mis reuniones después de la sesión: Granola, otra herramienta de transcripción, o pegando la transcripción a mano. Cualquier respuesta sirve. Sólo anótala.
+   - Pregúntame cómo voy a capturar mis reuniones después de la sesión: Granola, otra herramienta de transcripción (y si tiene MCP), o pegando la transcripción a mano. Cualquier respuesta sirve. Sólo anótala.
 
 6. RESUMEN
    - Dame una tabla con cada punto y LISTO o FALTA: vault (no está en una carpeta sincronizada), Obsidian abrió la misma carpeta (.obsidian encontrada), archivos del setup en el INBOX, «Copiar ruta» funciona, git, gh, gh con sesión iniciada, Python 3, jq, Claude Code. Agrega una fila «cuenta de Claude» (personal o de equipo), una fila «usuario de GitHub» y una fila «transcripción» con mi respuesta.
