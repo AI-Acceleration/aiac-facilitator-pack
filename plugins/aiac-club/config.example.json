@@ -1,0 +1,48 @@
+{
+  "_doc": "Copia este archivo a ~/.config/aiac-club/config.json (o apunta AIAC_CLUB_CONFIG a otra ruta) y llena cada valor. Las claves están documentadas en references/config.md. Ningún valor de aquí se envía a ningún lado: lo leen las skills en tu máquina.",
+  "vault": {
+    "root": "",
+    "projects": "01 PROJECTS",
+    "inbox": "00 HUB/00 INBOX"
+  },
+  "program": {
+    "name": "AI Acceleration Club",
+    "brief_path": "",
+    "participant_root": "01 PROJECTS/AI Acceleration/AI Acceleration Phase0"
+  },
+  "facilitator": {
+    "name": "",
+    "email": "",
+    "signature": ""
+  },
+  "google": {
+    "config_dir": "",
+    "gws_bin": "gws"
+  },
+  "intake": {
+    "sheet_id": "",
+    "range": "Intake!A:U"
+  },
+  "feedback": {
+    "form_url": {
+      "es": ""
+    }
+  },
+  "decks": {
+    "es": []
+  },
+  "starter_pack": {
+    "repo": "AI-Acceleration/cc-starter-pack",
+    "tag": "v1.0.1",
+    "sha": "a85d906849f1fbd200d0e44a59b0d1f24b450135"
+  },
+  "recorder": {
+    "default": "granola"
+  },
+  "minutes": {
+    "root": "03 REFERENCE/AIAC Minutes"
+  },
+  "mail": {
+    "send_command": ""
+  }
+}
