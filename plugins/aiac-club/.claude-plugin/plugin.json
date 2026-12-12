@@ -1,0 +1,10 @@
+{
+  "name": "aiac-club",
+  "version": "0.1.0",
+  "description": "Método AI Acceleration Club para facilitadores: Phase 0 (solo y grupal) y Phase 1, en español. Cinco skills — club (secuenciador), aiac-track-create (ficha del participante), aiac-prep (materiales rendidos con tools/generar.py), aiac-session (conductor en vivo con compuertas) y aiac-close (cierre, minuta, correo en borrador). Cada facilitador lo configura con su propio vault, hoja de Intake y correo (config.json); no envía nada sin aprobación explícita.",
+  "author": {
+    "name": "AIAC"
+  },
+  "license": "MIT",
+  "keywords": ["aiac", "onboarding", "facilitator", "claude-code", "obsidian", "es"]
+}

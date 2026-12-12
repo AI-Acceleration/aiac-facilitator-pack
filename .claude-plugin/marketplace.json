@@ -1,0 +1,21 @@
+{
+  "name": "aiac-facilitator-pack",
+  "owner": {
+    "name": "AIAC"
+  },
+  "metadata": {
+    "description": "Plugins de Claude Code para facilitadores certificados del AI Acceleration Club.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "aiac-club",
+      "description": "Método AI Acceleration Club (Phase 0 solo/grupal + Phase 1, español) para facilitadores.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AIAC"
+      },
+      "source": "./plugins/aiac-club"
+    }
+  ]
+}

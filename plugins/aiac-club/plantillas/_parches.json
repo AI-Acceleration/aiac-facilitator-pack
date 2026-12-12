@@ -1,0 +1,18 @@
+{
+  "#1": {"fuentes": ["setup", "prerrequisitos", "prevuelo"], "secciones": ["setup.paso6", "setup.paso12", "prerrequisitos.pasos", "prevuelo.prompt"]},
+  "#2": {"fuentes": ["setup"], "secciones": ["setup.paso6"]},
+  "#3": {"fuentes": ["setup"], "secciones": ["setup.paso11_5"]},
+  "#5": {"fuentes": ["setup"], "secciones": ["setup.paso0"]},
+  "#7": {"fuentes": ["setup", "next-steps"], "secciones": ["setup.paso12_5", "next-steps.parte1"]},
+  "#8": {"fuentes": ["setup"], "secciones": ["setup.faseD"]},
+  "#10": {"fuentes": ["setup"], "secciones": ["setup.paso1_5"]},
+  "#11": {"fuentes": ["setup"], "secciones": ["setup.paso3_5"]},
+  "#12": {"fuentes": ["setup"], "secciones": ["setup.paso3_5", "setup.paso12"]},
+  "#14": {"fuentes": ["setup", "prerrequisitos", "prevuelo"], "secciones": ["setup.intro", "prerrequisitos.siguiente", "prevuelo.prompt"]},
+  "#15": {"fuentes": ["setup", "prerrequisitos", "prevuelo"], "secciones": ["setup.intro", "setup.paso1", "prerrequisitos.pasos", "prevuelo.intro"]},
+  "#16": {"fuentes": ["setup"], "secciones": ["setup.paso9"]},
+  "D1": {"fuentes": ["setup", "prerrequisitos", "prevuelo"], "secciones": ["setup.intro", "prerrequisitos.siguiente", "prevuelo.intro"]},
+  "D8": {"fuentes": ["setup", "prerrequisitos", "prevuelo"], "secciones": ["setup.paso4", "prerrequisitos.pasos", "prevuelo.prompt"]},
+  "#9": {"fuentes": ["skills-config"], "secciones": ["skills.paso2_6"]},
+  "P8": {"fuentes": ["prevuelo", "skills-config"], "secciones": ["prevuelo.prompt", "skills.paso2_5", "skills.paso2_6"]}
+}

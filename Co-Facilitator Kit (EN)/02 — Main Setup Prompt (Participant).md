@@ -777,7 +777,7 @@ STATE_FILE="/tmp/claude-ctx-warn-${SID}"
 
 FILLED=$((PCT / 10))
 EMPTY=$((10 - FILLED))
-BAR=$(printf "%${FILLED}s" | tr ' ' '▓')$(printf "%${EMPTY}s" | tr ' ' '░')
+BAR=$(printf "%${FILLED}s" | sed 's/ /▓/g')$(printf "%${EMPTY}s" | sed 's/ /░/g')
 
 RESET=$'\033[0m'
 if [ "$PCT" -ge 75 ]; then
